@@ -13,7 +13,7 @@ BOT_TOKEN = os.getenv('BOT_TOKEN')
 ADMIN_ID = int(os.getenv('ADMIN_ID', 0))
 
 # جلب الدومين مع التأكد من إزالة المائل الأخير لضمان سلامة الروابط
-DOMAIN = os.getenv('DOMAIN', "https://mr-mho-bot-hewc.onrender.com").strip('/')
+DOMAIN = os.getenv('DOMAIN', "https://sumoualarqam.onrender.com").strip('/')
 
 # --- إعدادات قاعدة البيانات ---
 # الرابط يتم جلبه من متغيرات البيئة في ريندر لضمان السرية والتحكم
